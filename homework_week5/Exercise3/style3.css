@@ -1,0 +1,43 @@
+/* Basic styling */
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+/* Card grid container */
+.cards-container {
+    display: grid;
+    grid-template-columns: 1fr;   /* Default: 1 column on phone */
+    gap: 20px;
+}
+
+/* Card style */
+.card {
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+    background: #fafafa;
+    border-radius: 8px;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+/* --- MEDIA QUERIES --- */
+
+/* 2 columns for tablets (>= 600px) */
+@media screen and (min-width: 600px) {
+    .cards-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 3 columns for large screens (>= 1024px) */
+@media screen and (min-width: 1024px) {
+    .cards-container {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
